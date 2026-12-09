@@ -10,6 +10,7 @@
     "generate:demo-assets": "python3 scripts/generate-demo-assets.py",
     "generate:carousel": "python3 scripts/generate-carousel.py",
     "generate:pdf": "python3 scripts/generate-pdf.py",
+    "generate:spec": "python3 scripts/generate-template-spec-pdf.py",
     "build:sales": "npm run sync && npm --prefix pagina-vendas run build",
     "build:webapp": "npm run sync && npm --prefix webapp run build",
     "build:all": "npm run sync && npm --prefix pagina-vendas run build && npm --prefix webapp run build",

@@ -25,11 +25,13 @@ template-lowticket/
 │   ├── import-csv.mjs      # Importa .zip de imagens + relatorio_coleta.csv para o template
 │   ├── generate-demo-assets.py # Gera mockups e diagramas padrão do template
 │   ├── generate-carousel.py    # Gera as 10 fichas 3:4 em carrossel_pagina/ e na página de vendas
-│   └── generate-pdf.py         # Renderiza entregavel_final.pdf em alta nitidez
+│   ├── generate-pdf.py         # Renderiza entregavel_final.pdf em alta nitidez
+│   └── generate-template-spec-pdf.py # Gera ESPECIFICACAO_1A1_TEMPLATE_LOWTICKET.pdf para Designer/IA
 ├── pagina-vendas/          # App Vite da Página de Vendas (deploy raiz na Vercel)
 ├── webapp/                 # App Vite do Web App Entregável (deploy separado na Vercel)
 ├── carrossel_pagina/       # 10 imagens .webp prontas para o carrossel da página de vendas
 ├── entregavel_final.pdf    # PDF final otimizado para celular
+├── ESPECIFICACAO_1A1_TEMPLATE_LOWTICKET.pdf # Manual 1:1 completo (layout, campos, mockups, scripts)
 └── DESIGN_RULES.md         # Regras protegidas de conversão e estrutura
 ```
 
@@ -60,11 +62,12 @@ O script lê o CSV (incluindo `TRIAGEM_TROCA.md` se houver), converte as imagens
 python3 scripts/optimize-images.py raw_assets/mockups pagina-vendas/public/images --max-kb 120 --max-width 1200
 ```
 
-### 5. Gerar Carrossel (10 fichas), PDF, sincronizar, compilar e validar
+### 5. Gerar Carrossel (10 fichas), PDF, especificação, sincronizar, compilar e validar
 ```bash
 npm run generate:carousel
 npm run generate:pdf
 npm run build:all
+npm run generate:spec
 npm test
 ```
 
