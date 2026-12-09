@@ -1,0 +1,43 @@
+{
+  "name": "Template Low-Ticket Azul Profissional",
+  "fonts": {
+    "heading": "Archivo Black",
+    "body": "Inter",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800;900&display=swap"
+  },
+  "colors": {
+    "topBarBg": "#E22400",
+    "topBarText": "#FFFFFF",
+    "primary": "#005B96",
+    "primaryDark": "#003F6B",
+    "primaryText": "#FFFFFF",
+    "accent": "#FFAA00",
+    "accentText": "#FFFFFF",
+    "ctaGreen": "#39B574",
+    "ctaGreenShadow": "#268A54",
+    "ctaText": "#FFFFFF",
+    "statusOk": "#10B981",
+    "statusDefect": "#EF4444",
+    "background": "#F4F4F4",
+    "surface": "#FFFFFF",
+    "text": "#333333",
+    "textMuted": "#4A423D",
+    "heroPillBg": "#FCE9D8",
+    "heroPillText": "#3A1B09",
+    "heroListText": "#FFE08A",
+    "bonusCardBg": "#E6F5FD",
+    "bonusTagBg": "#FFE08A",
+    "bonusTagText": "#2D1107",
+    "bonusValueBg": "#1F1410",
+    "mintBg": "#EFFBF2",
+    "mintBorder": "#BFE7CF",
+    "footerBg": "#111111",
+    "footerText": "#FFFFFF",
+    "gold": "#E7B66F",
+    "danger": "#FF3B3B"
+  },
+  "layout": {
+    "radiusPx": 18,
+    "containerMaxPx": 1200
+  }
+}

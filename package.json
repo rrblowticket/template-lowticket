@@ -1,0 +1,18 @@
+{
+  "name": "template-lowticket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template reutilizável Combo Completo Low-Ticket (Página de Vendas + Web App Mobile-First + PDF + Carrossel) pronto para deploy na Vercel.",
+  "scripts": {
+    "sync": "node scripts/sync-config.mjs",
+    "optimize:images": "python3 scripts/optimize-images.py",
+    "import:csv": "node scripts/import-csv.mjs",
+    "generate:demo-assets": "python3 scripts/generate-demo-assets.py",
+    "generate:carousel": "python3 scripts/generate-carousel.py",
+    "generate:pdf": "python3 scripts/generate-pdf.py",
+    "build:sales": "npm run sync && npm --prefix pagina-vendas run build",
+    "build:webapp": "npm run sync && npm --prefix webapp run build",
+    "build:all": "npm run sync && npm --prefix pagina-vendas run build && npm --prefix webapp run build",
+    "test": "node --test pagina-vendas/tests/validate.test.mjs"
+  }
+}

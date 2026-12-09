@@ -1,0 +1,283 @@
+{
+  "seo": {
+    "title": "+50 Fichas Visuais — Guia Prático de Inspeção e Comparação",
+    "description": "Acesse +50 fichas visuais comparativas lado a lado no celular (Web App + PDF) para identificar pontos críticos em minutos antes de tomar sua decisão.",
+    "brandName": "Fichas Visuais Pro",
+    "category": "Material digital interativo (Web App + Guia PDF)"
+  },
+  "announcementBar": {
+    "prefix": "⚡ OFERTA ESPECIAL DISPONÍVEL APENAS HOJE",
+    "showDate": true
+  },
+  "hero": {
+    "badge": "🔒 Compra 100% Segura e Protegida",
+    "headline": "+50 FICHAS VISUAIS DE INSPEÇÃO RÁPIDA PARA IDENTIFICAR FALHAS E DESVIOS EM 15 MINUTOS",
+    "subheadline": "Abra a ficha no celular durante a avaliação, compare as imagens reais lado a lado e saiba exatamente onde olhar antes de decidir.",
+    "mockupImage": "/images/hero-mockup.webp",
+    "mockupAlt": "Web App Interativo e Guia PDF das +50 Fichas Visuais no celular",
+    "paragraph": "Consulte pelo celular em campo ou na bancada e encontre visualmente sinais ocultos, padrões originais vs. desvios e testes práticos para economizar tempo e dinheiro.",
+    "checklist": [
+      "Organizadas por módulo de verificação prática",
+      "100 imagens comparando \"Padrão Original\" vs. \"Alerta de Defeito\" com setas",
+      "Consulta rápida em 15 minutos direto pelo celular"
+    ],
+    "ctaText": "CONSULTAR AS FICHAS AGORA",
+    "ctaSubtext": "📲 Você recebe tudo na hora, direto no seu e-mail"
+  },
+  "carousel": {
+    "title": "VEJA AS FICHAS VISUAIS QUE VOCÊ VAI RECEBER NA PRÁTICA",
+    "subtitle": "Deslize ou toque em qualquer ficha para ampliar — comparativos reais com setas indicativas e teste rápido de 30 segundos.",
+    "items": [
+      { "image": "/images/carousel/ficha-01.webp", "alt": "Ficha #01 — Ponto de Inspeção Crítico A" },
+      { "image": "/images/carousel/ficha-02.webp", "alt": "Ficha #02 — Verificação Estrutural B" },
+      { "image": "/images/carousel/ficha-03.webp", "alt": "Ficha #03 — Análise Visual de Vedação e Fluxo" },
+      { "image": "/images/carousel/ficha-04.webp", "alt": "Ficha #04 — Conferência de Desgaste e Pressão" },
+      { "image": "/images/carousel/ficha-05.webp", "alt": "Ficha #05 — Alinhamento e Folga de Conjunto" },
+      { "image": "/images/carousel/ficha-06.webp", "alt": "Ficha #06 — Teste de Resposta e Estabilidade" },
+      { "image": "/images/carousel/ficha-07.webp", "alt": "Ficha #07 — Sinais Físicos de Uso Real" },
+      { "image": "/images/carousel/ficha-08.webp", "alt": "Ficha #08 — Conferência de Painel e Sensores" },
+      { "image": "/images/carousel/ficha-09.webp", "alt": "Ficha #09 — Identificação Oficial e Etiquetas" },
+      { "image": "/images/carousel/ficha-10.webp", "alt": "Ficha #10 — Checagem Final de Procedência" }
+    ]
+  },
+  "features": {
+    "title": "AS FICHAS VISUAIS POSSUEM:",
+    "items": [
+      {
+        "icon": "eye",
+        "text": "Identificação visual clara — compare padrão original vs. alerta de defeito lado a lado."
+      },
+      {
+        "icon": "layers",
+        "text": "Organização por módulo — consulte rapidamente cada setor durante a inspeção."
+      },
+      {
+        "icon": "smartphone",
+        "text": "Material digital acessível — leve o Web App e o PDF no celular para qualquer lugar."
+      },
+      {
+        "icon": "timer",
+        "text": "Testes práticos de 30 segundos — saiba exatamente o que tocar, olhar e medir na hora."
+      },
+      {
+        "icon": "trendingDown",
+        "text": "Poder de decisão e economia — use os defeitos achados para negociar ou evitar prejuízos."
+      }
+    ]
+  },
+  "painTimer": {
+    "title": "QUANTO PREJUÍZO VOCÊ TERIA SE TOMASSE A DECISÃO ERRADA SEM SABER?",
+    "subtitle": "Aproveite a oferta por tempo limitado",
+    "initialMinutes": 15,
+    "ctaText": "QUERO ACESSAR AGORA E USAR HOJE"
+  },
+  "idealForYou": {
+    "title": "ESTE PACOTE É IDEAL PARA VOCÊ QUE DESEJA",
+    "items": [
+      {
+        "title": "EVITAR CAIR EM ARMADILHAS",
+        "description": "Com as fichas visuais comparativas, você identifica maquiagens e falhas ocultas na hora."
+      },
+      {
+        "title": "TER UM GUIA DE BOLSO NA HORA H",
+        "description": "Consulte as fichas no celular durante a avaliação sem precisar decorar termos técnicos."
+      },
+      {
+        "title": "IDENTIFICAR SINAIS ADULTERADOS",
+        "description": "Compare sinais físicos reais com o que está sendo apresentado antes de fechar acordo."
+      },
+      {
+        "title": "FACILITAR O ACESSO ÀS INFORMAÇÕES",
+        "description": "Tenha Web App interativo e PDF digital de bolso prontos para abrir em qualquer celular."
+      },
+      {
+        "title": "ECONOMIZAR MILHARES DE REAIS",
+        "description": "Use cada ponto reprovado como argumento objetivo para abater custos ou fugir de problema."
+      },
+      {
+        "title": "DECIDIR COM SEGURANÇA TOTAL",
+        "description": "Confira identificações, registros, histórico e checklist completo antes de transferir seu dinheiro."
+      }
+    ]
+  },
+  "packageSection": {
+    "title": "TUDO O QUE VOCÊ VAI RECEBER",
+    "badge": "⚡ ACESSO IMEDIATO",
+    "cardTitle": "TUDO FOI ORGANIZADO PARA SER SIMPLES E FÁCIL DE APLICAR.",
+    "cardSubtitle": "Você escolhe o módulo e já inicia a verificação na mesma hora.",
+    "mockupImage": "/images/package-mockup.webp",
+    "mockupAlt": "Pacote completo com Web App Mobile, PDF e 6 bônus exclusivos",
+    "items": [
+      "+50 fichas visuais comparativas (100 imagens com setas)",
+      "Organização completa em 5 módulos de inspeção",
+      "Comparativo visual \"Padrão Original\" vs. \"Alerta de Defeito\"",
+      "Setas indicativas apontando exatamente onde olhar",
+      "Web App Interativo Mobile-First (funciona no navegador do celular)",
+      "Guia PDF Digital de Bolso para acesso offline",
+      "Checklist Interativo marcável em tempo real",
+      "Calculadora Automática de Desconto e Margem",
+      "Roteiro de testes práticos de 30 segundos",
+      "E muito mais…"
+    ]
+  },
+  "bonusSection": {
+    "title": "E NÃO PARA POR AÍ... TEM MAIS!",
+    "subtitle": "Você também vai receber…",
+    "badge": "🎁 6 BÔNUS EXCLUSIVOS",
+    "items": [
+      {
+        "number": 1,
+        "title": "Checklist Interativo de Inspeção em 15 Minutos",
+        "description": "Vá marcando cada ponto verificado direto no celular para não esquecer nenhum detalhe crítico.",
+        "value": "R$27",
+        "image": "/images/bonus-1.webp"
+      },
+      {
+        "number": 2,
+        "title": "Calculadora de Desconto na Negociação",
+        "description": "Marque os desvios encontrados e descubra na hora quanto de abatimento exigir no valor final.",
+        "value": "R$27",
+        "image": "/images/bonus-2.webp"
+      },
+      {
+        "number": 3,
+        "title": "Dossiê de Sinais Ocultos e Desgaste Real",
+        "description": "Os 12 sinais físicos discretos que revelam o histórico verdadeiro mesmo após tentativas de disfarce.",
+        "value": "R$27",
+        "image": "/images/bonus-3.webp"
+      },
+      {
+        "number": 4,
+        "title": "Guia de Perguntas-Chave e Vida Útil",
+        "description": "Tabela de referência rápida e perguntas diretas para nunca ser enrolado na avaliação técnica.",
+        "value": "R$27",
+        "image": "/images/bonus-4.webp"
+      },
+      {
+        "number": 5,
+        "title": "Checklist de Documentação e Procedência",
+        "description": "Passo a passo para conferir registros, etiquetas, restrições e evitar golpes comuns de intermediação.",
+        "value": "R$27",
+        "image": "/images/bonus-5.webp"
+      },
+      {
+        "number": 6,
+        "title": "Modelo de Acordo e Termo Blindado",
+        "description": "Modelo pronto e editável com cláusulas de proteção contra vícios ocultos, pendências anteriores e procedência.",
+        "value": "R$27",
+        "image": "/images/bonus-6.webp"
+      }
+    ]
+  },
+  "pricing": {
+    "urgencyBadge": "🔥 OFERTA POR TEMPO LIMITADO",
+    "title": "ESCOLHA A MELHOR OPÇÃO PARA VOCÊ",
+    "basic": {
+      "name": "PLANO BÁSICO",
+      "subtitle": "Você recebe:",
+      "items": [
+        "+50 fichas visuais comparativas",
+        "Acesso digital imediato",
+        "Comparativo visual \"Original vs. Defeito\"",
+        "Testes práticos de 30 segundos"
+      ],
+      "ctaText": "QUERO O PLANO BÁSICO"
+    },
+    "complete": {
+      "badgeTop": "⚡ MAIS VENDIDO",
+      "urgencyBadge": "🔥 OFERTA POR TEMPO LIMITADO",
+      "name": "PLANO COMPLETO",
+      "mockupImage": "/images/package-mockup.webp",
+      "mockupAlt": "Pacote Completo com Web App + PDF + 6 Bônus Exclusivos",
+      "highlightPill": "⚡ 2x MAIS CONTEÚDOS",
+      "items": [
+        "+50 fichas visuais comparativas (Web App + PDF)",
+        "Checklist Interativo de Inspeção em 15 Minutos",
+        "Calculadora de Desconto na Negociação",
+        "Dossiê de Sinais Ocultos e Desgaste Real",
+        "Guia de Perguntas-Chave e Vida Útil",
+        "Checklist de Documentação e Procedência",
+        "Modelo de Acordo e Termo Blindado",
+        "Acesso digital imediato e vitalício"
+      ],
+      "ctaText": "QUERO O PLANO COMPLETO"
+    },
+    "callout": {
+      "title": "UM ÚNICO DEFEITO ENCONTRADO PAGA 100x O VALOR DO PACOTE INTEIRO.",
+      "description": "Todo o resto vira economia no seu bolso."
+    },
+    "securityFooter": "Compra 100% segura e garantida."
+  },
+  "guarantee": {
+    "badgeDays": "15 DIAS",
+    "title": "GARANTIA DE 15 DIAS — ZERO RISCO PRA VOCÊ",
+    "introBold": "Isso significa que,",
+    "introText": "a qualquer momento, se você achar que:",
+    "bullets": [
+      "o material não faz sentido para a sua necessidade",
+      "as fichas não ajudam na hora da avaliação",
+      "ou simplesmente não quiser continuar."
+    ],
+    "closing": "Você pode solicitar o reembolso. Sem prazo, sem burocracia. O risco fica todo do nosso lado."
+  },
+  "faq": {
+    "title": "PERGUNTAS FREQUENTES",
+    "items": [
+      {
+        "question": "O acesso é imediato após a compra?",
+        "answer": "Sim! Assim que o pagamento for confirmado, você recebe imediatamente no seu e-mail o link de acesso ao Web App Interativo, ao Guia PDF e a todos os bônus do plano escolhido."
+      },
+      {
+        "question": "Posso acessar pelo celular durante a avaliação?",
+        "answer": "Com certeza. Todo o material foi desenhado especificamente para abrir rápido na tela do smartphone, permitindo comparar as imagens lado a lado em qualquer lugar."
+      },
+      {
+        "question": "As fichas vêm em formato impresso?",
+        "answer": "Não, o produto é 100% digital (Web App + PDF de alta nitidez). Isso garante acesso imediato, zero custo de frete e permite levar todo o material no bolso."
+      },
+      {
+        "question": "O que fazer se eu não gostar do material?",
+        "answer": "Você tem 15 dias de garantia incondicional. Basta solicitar o reembolso dentro da plataforma e devolvemos 100% do seu dinheiro sem perguntas."
+      },
+      {
+        "question": "As fichas são fáceis de entender?",
+        "answer": "Sim. Cada ficha mostra o padrão original em verde ao lado do alerta de defeito em vermelho, com setas apontando exatamente o que observar."
+      },
+      {
+        "question": "É necessário ter conhecimento técnico avançado para usar?",
+        "answer": "Não! O material foi criado justamente para pessoas comuns que não dominam a área técnica, mas querem avaliar com segurança de especialista."
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© Todos os direitos reservados.",
+    "disclaimer": "Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook. Após sair do Facebook, a responsabilidade não é deles e sim do nosso site. Fazemos todos os esforços para indicar claramente e mostrar todas as provas do produto e usamos resultados reais. Nós não vendemos o seu e-mail ou qualquer informação para terceiros. Jamais fazemos algum tipo de spam. Se você tiver alguma dúvida, sinta-se à vontade para usar o link de contato e falar conosco em horário comercial de Segunda a Sexta das 09h00 às 18h00. Lemos e respondemos todas as mensagens por ordem de chegada."
+  },
+  "upsellModal": {
+    "eyebrow": "Antes de finalizar",
+    "titlePrefix": "Leve tudo do Plano Completo por apenas",
+    "description": "Aproveite os 6 bônus exclusivos, o Web App Interativo, o Guia PDF e a Calculadora de Desconto pelo mesmo acesso imediato.",
+    "badge": "Melhor custo-benefício",
+    "sublabel": "Plano Completo com todos os 6 bônus",
+    "acceptCtaPrefix": "QUERO LEVAR O COMPLETO POR",
+    "declineIntro": "Prefere manter somente o material básico?",
+    "declineCtaPrefix": "SIM, QUERO SOMENTE O BÁSICO POR"
+  },
+  "exitOfferModal": {
+    "eyebrow": "Espere! Oferta especial de última chance",
+    "title": "Não saia de mãos vazias — leve o Plano Completo com desconto extra",
+    "description": "Ative agora o acesso imediato ao Web App, Guia PDF e aos 6 bônus exclusivos antes que o cronômetro zere.",
+    "timerLabel": "Oferta expira em",
+    "initialSeconds": 300,
+    "ctaPrefix": "QUERO APROVEITAR POR",
+    "sublabel": "Plano Completo + 6 bônus • Garantia de 15 dias",
+    "dismissText": "Não, obrigado. Continuar na página"
+  },
+  "scrollNudge": {
+    "defaultTitle": "+50 Fichas Visuais",
+    "endTitle": "Pronto para começar?",
+    "defaultSubtitle": "Web App + PDF + 6 bônus • Acesso imediato",
+    "endSubtitle": "Garantia de 15 dias • Volte aos planos em 1 toque",
+    "ctaText": "QUERO APROVEITAR"
+  }
+}

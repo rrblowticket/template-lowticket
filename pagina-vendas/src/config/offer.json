@@ -1,0 +1,32 @@
+{
+  "productName": "Pack +50 Fichas Visuais — Produto Modelo",
+  "bonusesIncludedByPlan": {
+    "basic": false,
+    "complete": true
+  },
+  "checkoutLinks": {
+    "basic": "LINK_CHECKOUT_BASICO",
+    "complete": "LINK_CHECKOUT_COMPLETO",
+    "upsellComplete": "LINK_CHECKOUT_UPSELL",
+    "exitComplete": "LINK_CHECKOUT_EXIT"
+  },
+  "prices": {
+    "basicOriginal": "R$ 27,90",
+    "basicCurrent": "R$ 17,90",
+    "basicNumeric": "17.90",
+    "basicInstallments": "ou 4x de R$4,48 no cartão",
+    "basicSavings": "R$10,00",
+    "completeOriginal": "R$ 67,90",
+    "completeCurrent": "R$ 27,90",
+    "completeNumeric": "27.90",
+    "completeInstallments": "ou 6x de R$4,65 no cartão",
+    "completeSavings": "R$40,00",
+    "upsellComplete": "R$ 21,99",
+    "exitComplete": "R$ 19,90"
+  },
+  "tracking": {
+    "utmScriptUrl": "https://rrbfyutm.vercel.app/api/utm-script.js",
+    "pixelScriptUrl": "https://rrbfyutm.vercel.app/api/pixel.js?id=SEU_PIXEL_ID_AQUI",
+    "siteUrl": "https://seu-dominio.vercel.app"
+  }
+}
